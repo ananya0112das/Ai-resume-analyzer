@@ -1,0 +1,33 @@
+:root { color-scheme: light; --bg:#f2f5f8; --card:#fff; --ink:#182433; --line:#d8e0e8; --navy:#12355b; --accent:#0f7c8c; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --bg:#0f1722; --card:#182434; --ink:#e8eef5; --line:#2c3b50; --navy:#0b2440; --accent:#38b2c2; }
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); line-height: 1.55; font-family: "Source Sans 3", Arial, sans-serif; }
+.wrap { max-width: 780px; margin: auto; padding: 0 18px; }
+header { background: var(--navy); color: #fff; padding: 40px 0 72px; }
+h1, h2, h3, .score b { font-family: "Source Serif 4", Georgia, serif; }
+h1 { margin: 0; font-size: 2.4rem; }
+h2 { font-size: 1.3rem; margin: 8px 0 12px; }
+h3 { font-size: 1rem; margin: 16px 0 4px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 24px; margin: 20px 0; box-shadow: 0 6px 20px rgb(0 0 0 / .06); }
+.first { margin-top: -44px; }
+label { font-weight: 700; }
+select { display: block; width: 100%; margin: 8px 0 18px; padding: 10px; font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 6px; }
+#file { position: absolute; opacity: 0; width: 1px; height: 1px; }
+#drop { display: block; text-align: center; padding: 32px 16px; border: 2px dashed var(--accent); border-radius: 8px; cursor: pointer; font-weight: 400; }
+#drop strong { display: block; font-size: 1.3rem; }
+#drop:hover, #file:focus-visible + #drop { outline: 3px solid var(--accent); }
+.score { margin: 0; color: var(--accent); }
+.score b { font-size: 4rem; }
+.chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { border: 1px solid var(--line); border-radius: 6px; padding: 3px 12px; }
+#fixes li { margin-bottom: 12px; }
+progress { width: 100%; height: 10px; accent-color: var(--accent); }
+.chips a { color: var(--accent); font-weight: 700; }
+.chips a { color: var(--accent); font-weight: 700; }
+#fixes { list-style: none; padding: 0; }
+details { border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 8px; padding: 12px 16px; }
+summary { cursor: pointer; font-weight: 700; }
+.example { border: 1px dashed var(--line); border-radius: 6px; padding: 8px 12px; }

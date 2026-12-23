@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume Analyzer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&family=Source+Serif+4:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><h1>Resume Analyzer</h1><p>A clear resume review for every career field.</p></div></header>
+<main class="wrap">
+  <section class="card first">
+    <label for="field">Target field (optional)</label>
+    <select id="field"><option value="">Suggest fields for me</option></select>
+    <input type="file" id="file" accept=".pdf,.docx,.txt">
+    <label id="drop" for="file"><strong>Upload your resume</strong>Click or drag a PDF, DOCX or TXT file</label>
+    <p id="message" role="status"></p>
+  </section>
+  <div id="result" hidden>
+    <section class="card"><p class="score"><b id="score">0</b> / 100</p><h2 id="verdict"></h2><ul id="stats" class="chips"></ul></section>
+    <section class="card"><h2>Section scores</h2><div id="meters"></div></section>
+    <section class="card"><h2>Recommended improvements</h2><p>Click a point to see why it matters, how to fix it and an example. Add only true details.</p><ol id="fixes"></ol></section>
+    <section class="card"><h2>Strengths</h2><ul id="strengths" class="chips"></ul><h2>Skills found</h2><ul id="skills" class="chips"></ul></section>
+    <section class="card"><h2>Career match and companies</h2><p>Companies are examples, not current job openings. Click a name to find its careers page.</p><div id="jobs"></div></section>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/mammoth@1.11.0/mammoth.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
